@@ -8,6 +8,14 @@ This repository contains a basic implementation of graph data structures and tra
 - Depth-First Search (DFS)
 - Unit tests using SUnit
 
+## Example
+
+Graph:
+1 → 2, 3  
+2 → 4  
+
+BFS from 1 → [1, 2, 3, 4]
+
 ## Motivation
 This project is part of my preparation for GSoC with Pharo, focusing on understanding object-oriented design and graph algorithms in Smalltalk.
 
